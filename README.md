@@ -3,8 +3,6 @@
 Asks for the details and builds a clean Finnish quotation (*tarjous*) as HTML and PDF.
 The point is not the layout: it is that the numbers are right and the input is checked before anything is produced.
 
-![example](examples/esimerkki.pdf)
-
 Example output: [`examples/esimerkki.pdf`](examples/esimerkki.pdf) (all data is fictional).
 
 ## How it was made
