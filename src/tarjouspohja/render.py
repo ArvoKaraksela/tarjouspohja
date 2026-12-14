@@ -144,11 +144,20 @@ class PdfUnavailable(RuntimeError):
     """No Chrome/Chromium found: the HTML file can still be printed to PDF from any browser."""
 
 
+_MACOS_APPS = (
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Chromium.app/Contents/MacOS/Chromium",
+)
+
+
 def find_chrome() -> str | None:
     for name in ("google-chrome", "chromium", "chromium-browser", "chrome"):
         path = shutil.which(name)
         if path:
             return path
+    for app in _MACOS_APPS:  # on macOS Chrome is an app, not a command on PATH
+        if Path(app).is_file():
+            return app
     return None
 
 

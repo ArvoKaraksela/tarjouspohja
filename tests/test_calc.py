@@ -58,10 +58,10 @@ def test_vat_is_calculated_per_rate_on_summed_net() -> None:
 
 
 def test_mixed_rates_and_zero_rate() -> None:
-    t = totals(make_quote(line("1", "100", "25.5"), line("1", "200", "14"), line("1", "50", "0")))
+    t = totals(make_quote(line("1", "100", "25.5"), line("1", "200", "13.5"), line("1", "50", "0")))
     assert t.net == Decimal("350.00")
-    assert t.vat_by_rate == {Decimal("14"): Decimal("28.00"), Decimal("25.5"): Decimal("25.50")}
-    assert t.gross == Decimal("403.50")
+    assert t.vat_by_rate == {Decimal("13.5"): Decimal("27.00"), Decimal("25.5"): Decimal("25.50")}
+    assert t.gross == Decimal("402.50")
 
 
 def test_not_vat_registered_means_no_vat_at_all() -> None:

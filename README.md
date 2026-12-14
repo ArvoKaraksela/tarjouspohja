@@ -24,7 +24,7 @@ Output goes to `out/` as `tarjous-<number>.html` and, if Chrome/Chromium is inst
 ## What it checks
 
 - **Money:** `Decimal` everywhere, half-up rounding to cents. VAT is calculated once per rate on the summed net amounts, the usual way on Finnish invoices, not per row. Input like `1 234,50` and `25,5 %` is accepted.
-- **VAT rates:** 0, 10, 14 and 25.5 %. The list lives in one place (`validate.py`); check vero.fi when rates change. A seller who is not VAT-registered gets a quotation without VAT lines and with a note saying so.
+- **VAT rates:** 0, 10, 13.5 and 25.5 %. The list lives in one place (`validate.py`); 13.5 % replaced 14 % on 1 January 2026; check vero.fi when rates change. A seller who is not VAT-registered gets a quotation without VAT lines and with a note saying so.
 - **Y-tunnus:** the checksum is verified, not just the format.
 - **All problems at once:** missing names, bad e-mail, invalid dates or rates, no lines. The user sees the whole list in Finnish and nothing is written until it is fixed.
 - **Safe output:** all user text is HTML-escaped.

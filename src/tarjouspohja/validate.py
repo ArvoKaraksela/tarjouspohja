@@ -10,7 +10,7 @@ from tarjouspohja.models import Party, Quote
 
 # Finnish VAT rates. Kept in one place on purpose: check vero.fi when rates change.
 ALLOWED_VAT_RATES: frozenset[Decimal] = frozenset(
-    {Decimal(0), Decimal(10), Decimal(14), Decimal("25.5")}
+    {Decimal(0), Decimal(10), Decimal("13.5"), Decimal("25.5")}
 )
 
 _BUSINESS_ID = re.compile(r"^(\d{7})-(\d)$")
