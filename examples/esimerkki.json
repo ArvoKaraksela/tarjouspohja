@@ -1,0 +1,31 @@
+{
+  "number": "2026-001",
+  "issue_date": "2026-12-15",
+  "valid_days": 30,
+  "supplier": {
+    "name": "Esimerkki Tmi",
+    "business_id": "1618033-3",
+    "contact": "Erkki Esimerkki",
+    "email": "erkki@esimerkki.example",
+    "phone": "+358 40 123 4567",
+    "address": "Esimerkkikatu 1, 90100 Oulu"
+  },
+  "customer": {
+    "name": "Mallikas Oy",
+    "business_id": "1414213-0",
+    "contact": "Maija Mallikas",
+    "email": "maija@mallikas.example",
+    "address": "Malliraitti 5, 33100 Tampere"
+  },
+  "subject": "Myyntimateriaalin suunnittelu ja toteutus",
+  "summary": "Tarjous kattaa yritysesittelyn, tarjouspohjan ja myyntivalmennuksen koulutuskalvoston suunnittelun ja toteutuksen sovitun brändin mukaisesti.",
+  "lines": [
+    {"description": "Yritysesittely (12 diaa)", "quantity": 1, "unit": "kpl", "unit_price": "480", "vat_rate": "25.5"},
+    {"description": "Tarjouspohja (muokattava)", "quantity": 1, "unit": "kpl", "unit_price": "250", "vat_rate": "25.5"},
+    {"description": "Koulutuskalvosto, myyntivalmennus", "quantity": 1, "unit": "kpl", "unit_price": "620", "vat_rate": "25.5"},
+    {"description": "Muutoskierros", "quantity": "2,5", "unit": "h", "unit_price": "65", "vat_rate": "25.5"}
+  ],
+  "payment_terms_days": 14,
+  "delivery_note": "Ensimmäinen versio 5 arkipäivässä tilauksesta. Muutokset sovitaan erikseen.",
+  "notes": "Esimerkkitarjous: kaikki tiedot ovat keksittyjä."
+}
