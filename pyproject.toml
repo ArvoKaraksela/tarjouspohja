@@ -1,0 +1,28 @@
+[project]
+name = "tarjouspohja"
+version = "0.1.0"
+description = "Asks for the details and builds a clean Finnish quotation (tarjous) as HTML/PDF. Totals and VAT are calculated and validated."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "mypy"]
+
+[project.scripts]
+tarjouspohja = "tarjouspohja.cli:run"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+mypy_path = "src"
